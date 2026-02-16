@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer style={styles.footer}>
-      <p>--- All rights are reserved  ---</p>
+      <p>© 2026 AZ Development Solutions | All rights are reserved </p>
     </footer>
   );
 }
@@ -13,7 +13,7 @@ const styles = {
     left: 0,
     width: "100%",
     textAlign: "center",
-    backgroundColor: "Grey",
+    backgroundColor: "Black",
     color: "white",
     padding: "15px",
   },

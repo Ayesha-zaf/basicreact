@@ -1,14 +1,23 @@
 import { Link } from "react-router-dom";
+import logo from "../assets/mylogo.png";
 
 function Header() {
   return (
     <header style={styles.header}>
-      <h1 style={styles.title}>My Website</h1>
-      <nav style={styles.nav}>
-        <Link to="/"><button style={styles.button}>Home</button></Link>
-        <Link to="/about"><button style={styles.button}>About</button></Link>
-        <Link to="/contact"><button style={styles.button}>Contact</button></Link>
-      </nav>
+      <div style={styles.container}>
+        {/* Logo Section */}
+        <div style={styles.logoContainer}>
+          <img src={logo} alt="Logo" style={styles.logo} />
+          <h2 style={styles.siteName}>AZ Development Solutions</h2>
+        </div>
+
+        {/* Navigation */}
+        <nav>
+          <Link to="/" style={styles.link}>Home</Link>
+          <Link to="/about" style={styles.link}>About</Link>
+          <Link to="/contact" style={styles.link}>Contact</Link>
+        </nav>
+      </div>
     </header>
   );
 }
@@ -18,22 +27,36 @@ const styles = {
     position: "fixed",
     top: 0,
     left: 0,
-    width: "100%",
-    textAlign: "center",
-    backgroundColor: "Grey",
+    width: "96%",
+    backgroundColor: "Black",
     color: "white",
-    padding: "20px",
+    padding: "15px 40px",
+    boxShadow: "0 2px 10px rgba(0,0,0,0.2)",
+    
   },
-  title: { margin: 0, fontSize: "36px" },
-  nav: { marginTop: "15px" },
-  button: {
+  container: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+  logoContainer: {
+    display: "flex",
+    alignItems: "center",
+    gap: "20px",
+  },
+  logo: {
+    width: "40px",
+    height: "50px",
+  },
+  siteName: {
+    margin: 0,
+    fontSize: "30px",
+  },
+  link: {
     margin: "0 10px",
-    padding: "10px 20px",
-    fontSize: "16px",
-    cursor: "pointer",
-    border: "none",
-    borderRadius: "5px",
-    color: "#000",
+    textDecoration: "none",
+    color: "white",
+    fontWeight: "500",
   },
 };
 
